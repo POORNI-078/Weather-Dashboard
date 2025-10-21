@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Weather Dashboard</h1>
+
+    <div class="search">
+      <input id="cityInput" type="text" placeholder="Enter city (e.g., Chennai)" />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="card" class="card hidden">
+      <div class="top">
+        <div>
+          <h2 id="cityName">--</h2>
+          <p id="localTime" class="muted">--</p>
+        </div>
+        <img id="icon" alt="weather icon" />
+      </div>
+
+      <div class="body">
+        <p id="description" class="muted">--</p>
+        <p class="big"><span id="temp">--</span> °C</p>
+        <p>💧 Humidity: <span id="humidity">--</span>%</p>
+        <p>🌬️ Wind: <span id="wind">--</span> m/s</p>
+      </div>
+    </div>
+
+    <p id="error" class="error hidden"></p>
+
+    <footer class="muted small">
+      Built for <strong>Naan Mudhalvan</strong>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
